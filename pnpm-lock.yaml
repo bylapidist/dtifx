@@ -260,8 +260,8 @@ importers:
         specifier: 7.2.0
         version: 7.2.0
       supports-hyperlinks:
-        specifier: 5.0.0
-        version: 5.0.0
+        specifier: 5.1.0
+        version: 5.1.0
       wrap-ansi:
         specifier: 10.0.2
         version: 10.0.2
@@ -4504,8 +4504,8 @@ packages:
     resolution: {integrity: sha512-qpCAvRl9stuOHveKsn7HncJRvv501qIacKzQlO/+Lwxc9+0q2wLyv4Dfvt80/DPn2pqOBsJdDiogXGR9+OvwRw==}
     engines: {node: '>=8'}
 
-  supports-hyperlinks@5.0.0:
-    resolution: {integrity: sha512-+pKvWs0acYGnQAmn6UREXABwb/fsQfmGQgB/QnRP874122adqN0hvXZlOtT33czD77w3xNqmhSyY2jxoVgcTpg==}
+  supports-hyperlinks@5.1.0:
+    resolution: {integrity: sha512-luhJnTBpAkuVvopeND9DaowebfamxfILjbaRSKhl/OD8xEmgsS0UND8gOglJmMDwHvWNoWKFmOdvjwFaw4cnUw==}
     engines: {node: '>=22'}
 
   supports-preserve-symlinks-flag@1.0.0:
@@ -9716,7 +9716,7 @@ snapshots:
     dependencies:
       has-flag: 4.0.0
 
-  supports-hyperlinks@5.0.0:
+  supports-hyperlinks@5.1.0:
     dependencies:
       has-flag: 5.0.1
       supports-color: 11.0.0
