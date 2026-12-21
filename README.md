@@ -1,3 +1,5 @@
+> This repository is archived as of 21 Dec 2026. This experimental format has been superseded by improvements to the official DTCG format in v1.0.
+
 <!-- markdownlint-disable MD041 -->
 <!-- markdownlint-disable MD033 -->
 <div align="left">
